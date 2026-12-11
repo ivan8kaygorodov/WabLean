@@ -122,3 +122,8 @@ W(a,b) с `g(m x y) = m'(g x)(g y)`. Утверждения «изоморфны
 0 `sorry`. Из 65 утверждений статьи: 59 полностью в Lean, 6 цитируемых (в Lean доказано «⊇»),
 0 только T1/T2. Что других структур нет (список Thm `TdPstructures`), — цитата [kks26];
 классификация (Thm `classification`) доказана относительно этого списка.
+
+## Лицензия
+
+Copyright 2026 Ivan Kaygorodov, Roman Lubkov, Ilya Shiringovskiy.
+Распространяется по лицензии [Apache License 2.0](LICENSE), как и Mathlib.

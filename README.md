@@ -110,3 +110,8 @@ No false statement was found.
 ## Statistics
 
 69 modules (60 with theorems, 9 with checks), about 17 000 lines, 406 theorems in the audit.
+
+## License
+
+Copyright 2026 Ivan Kaygorodov, Roman Lubkov, Ilya Shiringovskiy.
+Licensed under the [Apache License 2.0](LICENSE), the same license as Mathlib.
