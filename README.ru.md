@@ -1,5 +1,7 @@
 # WabLean — формализация статьи о W(a,b) в Lean 4
 
+[![Build and audit](https://github.com/ivan8kaygorodov/WabLean/actions/workflows/ci.yml/badge.svg)](https://github.com/ivan8kaygorodov/WabLean/actions/workflows/ci.yml)
+
 Формализация статьи «Transposed δ-Poisson structures on the Witt-type algebras W(a,b)»
 (I. Kaygorodov, R. Lubkov, I. Shiringovskiy; файл `03-W(ab)-lastversion.tex`) в Lean 4 + Mathlib.
 

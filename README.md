@@ -1,5 +1,7 @@
 # WabLean — a Lean 4 formalization of transposed δ-Poisson structures on W(a,b)
 
+[![Build and audit](https://github.com/ivan8kaygorodov/WabLean/actions/workflows/ci.yml/badge.svg)](https://github.com/ivan8kaygorodov/WabLean/actions/workflows/ci.yml)
+
 This repository is a complete Lean 4 + Mathlib formalization of the paper
 
 > I. Kaygorodov, R. Lubkov, I. Shiringovskiy,
