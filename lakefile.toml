@@ -1,0 +1,19 @@
+name = "wablean"
+version = "1.0.0"
+keywords = ["math", "Lie algebras", "transposed Poisson"]
+defaultTargets = ["WabLean"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "WabLean"
+roots = ["WabLean", "WabLean.Checks"]

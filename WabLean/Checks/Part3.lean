@@ -1,0 +1,26 @@
+import WabLean.P3TPAut
+#print axioms Wab.laurent_vanish
+#print axioms Wab.chain0
+#print axioms Wab.chain
+#print axioms Wab.localinner
+#print axioms Wab.separation
+#print axioms Wab.scalar
+#print axioms Wab.lieLocDer
+#print axioms Wab.test_m_C
+#print axioms Wab.tpLocDer
+#print axioms Wab.tp2locder
+#print axioms Wab.wittlocaut
+#print axioms Wab.separation_gen
+#print axioms Wab.separation2
+#print axioms Wab.scalar2
+#print axioms Wab.fix_P
+#print axioms Wab.sig_inv_left
+#print axioms Wab.sig_inv_right
+#print axioms Wab.isAutW_sig
+#print axioms Wab.isAutW_Ek
+#print axioms Wab.lieLocAut
+#print axioms Wab.Ek_comp
+#print axioms Wab.Ek_pres_iff
+#print axioms Wab.symm_pres
+#print axioms Wab.tpLocAut
+#print axioms Wab.tp2locaut

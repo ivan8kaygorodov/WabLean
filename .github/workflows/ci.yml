@@ -1,0 +1,26 @@
+name: Build and audit
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # installs elan, fetches the Mathlib cache and runs `lake build`
+      - uses: leanprover/lean-action@v1
+
+      - name: No sorry / admit / axiom
+        run: |
+          if grep -rnE "sorry|admit|^axiom" WabLean; then exit 1; fi
+
+      - name: Axiom audit
+        run: |
+          lake env lean Audit.lean | tee audit.txt
+          if grep -nE "sorryAx|error" audit.txt; then exit 1; fi
+          test "$(grep -c 'depends on axioms' audit.txt)" -eq 406
+          test "$(grep 'depends on axioms' audit.txt | grep -vc 'propext\|Quot.sound')" -eq 0
